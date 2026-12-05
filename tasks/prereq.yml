@@ -1,8 +1,5 @@
 ---
-# - name: Install docker python sdk
-#   ansible.builtin.pip:
-#     name: docker
-
 - name: Install docker python sdk
-  ansible.builtin.apt:
+  ansible.builtin.package:
     name: python3-docker
+...
